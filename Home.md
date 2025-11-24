@@ -29,7 +29,7 @@ Assuming you have Python 3 installed and have unpacked a copy of this repository
 
 Run the Python interpreter:
 ```
-     > python3
+python3
 ```
 In the Python interpreter, execute the following commands:
 ```
